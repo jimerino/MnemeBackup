@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/Elementos de la solución/">
+    <File Path=".gitignore" />
+    <File Path="LICENSE.txt" />
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="src/Mneme.Client/Mneme.Client.csproj" />
+  <Project Path="src/Mneme.Core/Mneme.Core.csproj" />
+  <Project Path="src/Mneme.Server/Mneme.Server.csproj" />
+</Solution>
