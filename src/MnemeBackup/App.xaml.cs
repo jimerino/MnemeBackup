@@ -2,7 +2,7 @@
 using System.Data;
 using System.Windows;
 
-namespace Mneme.Server
+namespace MnemeBackup
 {
     /// <summary>
     /// Interaction logic for App.xaml

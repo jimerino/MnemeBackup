@@ -3,8 +3,11 @@
     <File Path=".gitignore" />
     <File Path="LICENSE.txt" />
     <File Path="README.md" />
+    <Project Path="Mneme.Repository.Agent/Mneme.Repository.Agent.csproj" Id="91a4f195-be9d-4b12-a591-803f43297b34" />
   </Folder>
-  <Project Path="src/Mneme.Client/Mneme.Client.csproj" />
+  <Project Path="src/Mneme.Core.Tests/Mneme.Core.Tests.csproj" />
   <Project Path="src/Mneme.Core/Mneme.Core.csproj" />
-  <Project Path="src/Mneme.Server/Mneme.Server.csproj" />
+  <Project Path="src/Mneme.Repository.Agent/Mneme.Repository.Agent.csproj" />
+  <Project Path="src/Mneme.Server.Agent/Mneme.Server.Agent.csproj" />
+  <Project Path="src/MnemeBackup/MnemeBackup.csproj" />
 </Solution>

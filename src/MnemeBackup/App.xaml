@@ -1,7 +1,7 @@
-﻿<Application x:Class="Mneme.Server.App"
+﻿<Application x:Class="MnemeBackup.App"
              xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-             xmlns:local="clr-namespace:Mneme.Server"
+             xmlns:local="clr-namespace:MnemeBackup"
              StartupUri="MainWindow.xaml">
     <Application.Resources>
          
